@@ -1,0 +1,19 @@
+{
+    "model_name": "bert_base",
+    "checkpoint": "google-bert/bert-base-uncased",
+    "accuracy": 0.932,
+    "precision_macro": 0.8850454653124592,
+    "recall_macro": 0.889774026284002,
+    "f1_macro": 0.8866201414576266,
+    "params_total": 109486854,
+    "params_trainable": 109486854,
+    "model_size_mb": 418.5885467529297,
+    "train_time_sec": 1308.154049093,
+    "inference_time_ms_per_example": 3.774409104500137,
+    "lr_used": 5e-05,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "seed": 42,
+    "device": "cuda"
+}

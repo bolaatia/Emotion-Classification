@@ -1,0 +1,73 @@
+{
+    "model_name": "RoBERTa-base",
+    "checkpoint": "FacebookAI/roberta-base",
+    "accuracy": 0.9295,
+    "precision_macro": 0.9121246455095268,
+    "recall_macro": 0.8507382357783498,
+    "f1_macro": 0.8731567399807748,
+    "params_total": 124650246,
+    "params_trainable": 124650246,
+    "model_size_mb": 478.92,
+    "train_time_sec": 304.6094,
+    "inference_time_ms_per_example": 3.211,
+    "lr_used": 5e-05,
+    "epochs": 3,
+    "batch_size": 16,
+    "max_length": 128,
+    "seed": 42,
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "gradient_accumulation_steps": 1,
+    "effective_batch_size": 16,
+    "test_samples": 2000,
+    "confusion_matrix": [
+        [
+            559,
+            0,
+            0,
+            15,
+            7,
+            0
+        ],
+        [
+            3,
+            678,
+            11,
+            2,
+            0,
+            1
+        ],
+        [
+            0,
+            40,
+            119,
+            0,
+            0,
+            0
+        ],
+        [
+            8,
+            2,
+            0,
+            256,
+            9,
+            0
+        ],
+        [
+            3,
+            0,
+            0,
+            6,
+            211,
+            4
+        ],
+        [
+            3,
+            9,
+            0,
+            0,
+            18,
+            36
+        ]
+    ]
+}

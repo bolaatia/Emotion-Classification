@@ -1,0 +1,19 @@
+{
+  "model_name": "electra_small",
+  "checkpoint": "google/electra-small-discriminator",
+  "accuracy": 0.919,
+  "precision_macro": 0.865574,
+  "recall_macro": 0.909747,
+  "f1_macro": 0.882668,
+  "params_total": 13550342,
+  "params_trainable": 13550342,
+  "model_size_mb": 52.3935,
+  "train_time_sec": 153.2428,
+  "inference_time_ms_per_example": 0.79487,
+  "lr_used": 5e-05,
+  "epochs": 3,
+  "batch_size": 32,
+  "max_length": 128,
+  "seed": 42,
+  "device": "GPU"
+}

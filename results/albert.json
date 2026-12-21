@@ -1,0 +1,19 @@
+{
+    "model_name": "albert",
+    "checkpoint": "albert/albert-base-v2",
+    "accuracy": 0.9295,
+    "precision_macro": 0.8905766943815777,
+    "recall_macro": 0.8790549389726269,
+    "f1_macro": 0.8840254516606714,
+    "params_total": 11688198,
+    "params_trainable": 11688198,
+    "model_size_mb": 47.49041748046875,
+    "train_time_sec": 209.9630430699999,
+    "inference_time_ms_per_example": 1.4400097569999843,
+    "lr_used": 5e-05,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "seed": 42,
+    "device": "GPU"
+}

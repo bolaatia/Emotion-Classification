@@ -1,0 +1,19 @@
+{
+    "model_name": "DistilBERT",
+    "checkpoint": "distilbert/distilbert-base-uncased",
+    "accuracy": 0.9285,
+    "precision_macro": 0.8887560334639644,
+    "recall_macro": 0.8776844617736136,
+    "f1_macro": 0.8817311672618078,
+    "params_total": 66958086,
+    "params_trainable": 66958086,
+    "model_size_mb": 256.12,
+    "train_time_sec": 219.5,
+    "inference_time_ms_per_example": 4.333906054496765,
+    "lr_used": 5e-05,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "seed": 42,
+    "device": "GPU"
+}

@@ -1,0 +1,20 @@
+{
+    "model_name": "baseline",
+    "checkpoint": "TF-IDF + Logistic Regression",
+    "accuracy": 0.8495,
+    "precision_macro": 0.8438421964178943,
+    "recall_macro": 0.7257289578170867,
+    "f1_macro": 0.766803336497888,
+    "params_total": 197976,
+    "params_trainable": 197976,
+    "model_size_mb": 2.749192237854004,
+    "train_time_sec": 33.76653847199998,
+    "inference_time_ms_per_example": 0.0022788714999819604,
+    "lr_used": null,
+    "epochs": 0,
+    "batch_size": 32,
+    "max_length": 128,
+    "seed": 42,
+    "device": "cuda",
+    "selected_C": 2.0
+}

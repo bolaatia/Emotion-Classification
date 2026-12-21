@@ -1,0 +1,19 @@
+{
+  "model_name": "minilm",
+  "checkpoint": "microsoft/MiniLM-L12-H384-uncased",
+  "accuracy": 0.923,
+  "precision_macro": 0.883901,
+  "recall_macro": 0.868303,
+  "f1_macro": 0.875125,
+  "params_total": 33362310,
+  "params_trainable": 33362310,
+  "model_size_mb": 127.9693,
+  "train_time_sec": 165.7029,
+  "inference_time_ms_per_example": 3.317105,
+  "lr_used": 5e-05,
+  "epochs": 3,
+  "batch_size": 32,
+  "max_length": 128,
+  "seed": 42,
+  "device": "GPU"
+}
